@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+
+@plugin 'daisyui' {
+  themes:
+    opendesktop-light --default,
+    opendesktop-dark;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'opendesktop-light';
+  default: true;
+  prefersdark: false;
+  color-scheme: 'light';
+  --color-base-100: oklch(1 0 0);
+  --color-base-200: oklch(0.97 0 0);
+  --color-base-300: oklch(0.92 0 0);
+  --color-base-content: oklch(0.15 0 0);
+  --color-primary: oklch(0.18 0 0);
+  --color-primary-content: oklch(0.98 0 0);
+  --color-secondary: oklch(0.45 0 0);
+  --color-secondary-content: oklch(0.98 0 0);
+  --color-accent: oklch(0.55 0.22 27);
+  --color-accent-content: oklch(0.98 0 0);
+  --color-neutral: oklch(0.4 0 0);
+  --color-neutral-content: oklch(0.98 0 0);
+  --color-info: oklch(0.55 0.22 27);
+  --color-info-content: oklch(0.98 0 0);
+  --color-success: oklch(0.55 0.12 155);
+  --color-success-content: oklch(0.98 0 0);
+  --color-warning: oklch(0.6 0.15 75);
+  --color-warning-content: oklch(0.15 0 0);
+  --color-error: oklch(0.55 0.18 25);
+  --color-error-content: oklch(0.98 0 0);
+  --radius-selector: 9999px;
+  --radius-field: 0.375rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'opendesktop-dark';
+  default: false;
+  prefersdark: true;
+  color-scheme: 'dark';
+  --color-base-100: oklch(0.16 0 0);
+  --color-base-200: oklch(0.2 0 0);
+  --color-base-300: oklch(0.26 0 0);
+  --color-base-content: oklch(0.92 0 0);
+  --color-primary: oklch(0.92 0 0);
+  --color-primary-content: oklch(0.16 0 0);
+  --color-secondary: oklch(0.7 0 0);
+  --color-secondary-content: oklch(0.16 0 0);
+  --color-accent: oklch(0.62 0.21 27);
+  --color-accent-content: oklch(0.16 0 0);
+  --color-neutral: oklch(0.75 0 0);
+  --color-neutral-content: oklch(0.16 0 0);
+  --color-info: oklch(0.62 0.21 27);
+  --color-info-content: oklch(0.16 0 0);
+  --color-success: oklch(0.7 0.14 155);
+  --color-success-content: oklch(0.16 0 0);
+  --color-warning: oklch(0.75 0.15 75);
+  --color-warning-content: oklch(0.16 0 0);
+  --color-error: oklch(0.68 0.19 25);
+  --color-error-content: oklch(0.16 0 0);
+  --radius-selector: 9999px;
+  --radius-field: 0.375rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* Terminal mockups: always a near-black surface with light text,
+   regardless of the active site theme. */
+.mockup-code {
+  background-color: #0a0a0c;
+  color: #fafafa;
+}
+.mockup-code pre,
+.mockup-code code {
+  color: #fafafa;
+}
+.mockup-code pre::before {
+  color: #71717a;
+}
+[data-theme='opendesktop-dark'] .mockup-code {
+  border: 1px solid #2e2e33;
+}
+
+/* Theme toggle icons: show the icon matching the active theme. */
+.theme-icon-sun {
+  display: none;
+}
+[data-theme='opendesktop-dark'] .theme-icon-sun {
+  display: inline-flex;
+}
+[data-theme='opendesktop-dark'] .theme-icon-moon {
+  display: none;
+}
+[data-theme='opendesktop-light'] .theme-icon-moon {
+  display: inline-flex;
+}
+[data-theme='opendesktop-light'] .theme-icon-sun {
+  display: none;
+}

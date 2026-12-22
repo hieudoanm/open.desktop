@@ -1,0 +1,43 @@
+# Node / Turborepo
+node_modules/
+.turbo/
+dist/
+coverage/
+out/
+.next/
+*.tsbuildinfo
+pnpm-debug.log*
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Kotlin
+.kotlin/
+*.kotlin_module
+
+# Android / local environment
+local.properties
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing — never commit keystores or credentials
+*.keystore
+*.jks
+*.pem
+signing.properties
+key.properties
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

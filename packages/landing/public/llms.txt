@@ -1,0 +1,31 @@
+# OpenDesktop
+
+> OpenDesktop is a free, open-source desktop environment for Android — a home
+> launcher with a taskbar, workspaces, application launcher, file manager,
+> notification centre and global search. No root, no accounts, MIT.
+
+- Repository: https://github.com/hieudoanm/open.desktop
+- Site: https://hieudoanm.github.io/open.desktop/
+
+## Documentation
+
+### getting-started
+
+- [Installation](https://hieudoanm.github.io/open.desktop/docs/getting-started/installation/)
+- [First session](https://hieudoanm.github.io/open.desktop/docs/getting-started/first-session/)
+
+### concepts
+
+- [What OpenDesktop is](https://hieudoanm.github.io/open.desktop/docs/concepts/what-opendesktop-is/)
+- [The desktop shell model](https://hieudoanm.github.io/open.desktop/docs/concepts/desktop-shell/)
+- [Architecture](https://hieudoanm.github.io/open.desktop/docs/concepts/architecture/)
+
+### guides
+
+- [External displays](https://hieudoanm.github.io/open.desktop/docs/guides/external-display/)
+- [Permissions and data access](https://hieudoanm.github.io/open.desktop/docs/guides/permissions-and-data/)
+- [Troubleshooting](https://hieudoanm.github.io/open.desktop/docs/guides/troubleshooting/)
+
+### api-reference
+
+- [Platform integration](https://hieudoanm.github.io/open.desktop/docs/api-reference/platform-integration/)
