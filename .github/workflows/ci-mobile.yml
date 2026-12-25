@@ -40,7 +40,7 @@ jobs:
           sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4.4.4
+        uses: gradle/actions/setup-gradle@v6.5.0
 
       - name: Make wrapper executable
         run: chmod +x ./packages/apps/mobile/android/gradlew
