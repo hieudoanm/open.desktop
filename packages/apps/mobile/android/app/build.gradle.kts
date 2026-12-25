@@ -6,6 +6,8 @@ plugins {
 android {
     namespace = "org.open.desktop"
     compileSdk = 37
+    // Compose 1.13 libraries compile against API 37.1.
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "org.open.desktop"
