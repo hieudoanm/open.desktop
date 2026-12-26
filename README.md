@@ -7,6 +7,12 @@ The goal is a Samsung DeX / Motorola Smart Connect–class experience, built on 
 > **Status:** early development — application-level foundations across Phases 1–4 exist, with system integration and production release still incomplete. See `docs/roadmap.md` and `docs/development/` for exact status.
 
 
+## Screenshots
+
+| Home | Downloads |
+| --- | --- |
+| ![OpenDesktop landing — desktop environment for Android](packages/landing/screenshots/00-home.png) | ![Downloads](packages/landing/screenshots/01-downloads.png) |
+
 ## Current capabilities
 
 Implemented application-level foundations include:
