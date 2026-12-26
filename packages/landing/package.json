@@ -12,7 +12,8 @@
     "prebuild": "rimraf .next out",
     "build": "next build",
     "start": "next start",
-    "test": "vitest run --passWithNoTests"
+    "test": "vitest run --passWithNoTests",
+    "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
     "daisyui": "5.8.3",
@@ -25,9 +26,12 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.5",
+    "@testing-library/jest-dom": "8.0.0",
+    "@testing-library/react": "16.3.3",
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "eslint-config-next": "16.5.3",
     "jsdom": "31.3.0",
