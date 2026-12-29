@@ -4,8 +4,8 @@ OpenDesktop: a free, open-source desktop environment for Android (external monit
 
 ## Layout
 
-- `packages/apps/mobile/android/app/` — Android application module (`org.open.desktop`), Compose Material 3 UI, registered as `HOME` launcher activity.
-- `packages/apps/mobile/android/core/common/` — pure Kotlin/JVM module (`org.open.desktop.core`): domain models (`Models.kt`), `AppCatalogue` search/sort, `DesktopGrid` math, `Shortcuts`, `Workspaces`. **Must not depend on Android APIs.**
+- `packages/apps/native/mobile/android/app/` — Android application module (`org.open.desktop`), Compose Material 3 UI, registered as `HOME` launcher activity.
+- `packages/apps/native/mobile/android/core/common/` — pure Kotlin/JVM module (`org.open.desktop.core`): domain models (`Models.kt`), `AppCatalogue` search/sort, `DesktopGrid` math, `Shortcuts`, `Workspaces`. **Must not depend on Android APIs.**
 - `docs/development/` — authoritative specs: `master-development.md` (vision + workflow rules) and `phase-0.md`–`phase-6.md`. **Read the relevant phase doc before implementing; phases are sequential.**
 
 ## Commands
@@ -17,7 +17,7 @@ make lint                    # Kotlin formatting checks and Android static analy
 make test                    # all unit tests
 make build                   # debug APK
 make verify                  # lint, test and build
-cd packages/apps/mobile/android  # all Gradle commands run here
+cd packages/apps/native/mobile/android  # all Gradle commands run here
 ./gradlew :core:common:test  # fast pure-JVM core tests
 make assets                  # regenerate branding PNG assets
 ./scripts/install.sh         # build and install on a connected Android device

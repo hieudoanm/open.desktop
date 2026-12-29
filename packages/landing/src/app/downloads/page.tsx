@@ -32,7 +32,7 @@ const MOBILE: DownloadCell[] = [
 const SOURCE_STEPS: { label: string; cmd: string }[] = [
   {
     label: 'Clone and build',
-    cmd: 'git clone https://github.com/hieudoanm/open.desktop && cd open.desktop/packages/apps/mobile/android && ./gradlew :app:assembleDebug',
+    cmd: 'git clone https://github.com/hieudoanm/open.desktop && cd open.desktop/packages/apps/native/mobile/android && ./gradlew :app:assembleDebug',
   },
   {
     label: 'Install on a connected device',

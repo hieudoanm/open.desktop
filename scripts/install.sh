@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-ANDROID_DIR="$ROOT_DIR/packages/apps/mobile/android"
+ANDROID_DIR="$ROOT_DIR/packages/apps/native/mobile/android"
 APK_PATH="$ANDROID_DIR/app/build/outputs/apk/debug/app-debug.apk"
 PACKAGE_NAME="org.open.desktop"
 # Legacy application id from before the org.opendesk -> org.open.desktop rename.

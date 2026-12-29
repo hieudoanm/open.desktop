@@ -75,7 +75,7 @@ gradle/libs.versions.toml  # Version catalog — all dependency versions live he
 
 - JDK 21
 - Android SDK (API 37 compile, minSdk 26, targetSdk 37)
-- Gradle wrapper (`packages/apps/mobile/android/gradlew`, Gradle 9.9.4) — no system install needed
+- Gradle wrapper (`packages/apps/native/mobile/android/gradlew`, Gradle 9.9.4) — no system install needed
 
 Set `sdk.dir` in `local.properties` (gitignored) or via `ANDROID_HOME`.
 
@@ -98,7 +98,7 @@ make build
 make verify
 
 # Unit tests for core logic only (pure JVM — fast, no emulator)
-cd packages/apps/mobile/android
+cd packages/apps/native/mobile/android
 ./gradlew :core:common:test
 
 # Regenerate branding PNG assets
@@ -116,7 +116,7 @@ make assets
 - **Kotlin only**, `org.open.desktop.*` package namespace (`org.open.desktop` for the app, `org.open.desktop.core` for shared logic).
 - **`:core:common` must stay Android-free** — plain Kotlin/JVM so it unit-tests without an emulator. Android APIs belong in `:app`.
 - **All dependency versions live in `gradle/libs.versions.toml`** — never hardcode versions in module `build.gradle.kts` files.
-- Kotlin style is enforced with Spotless + ktlint; run `./gradlew spotlessApply` from `packages/apps/mobile/android` before committing and verify with `./gradlew spotlessCheck`.
+- Kotlin style is enforced with Spotless + ktlint; run `./gradlew spotlessApply` from `packages/apps/native/mobile/android` before committing and verify with `./gradlew spotlessCheck`.
 - Compose UI uses Material 3 + the version catalog BOM; keep UI state in the app layer, domain rules in `core:common`.
 - No root, no privileged APIs in the base app — anything requiring them is documented per `docs/development/master-development.md`.
 

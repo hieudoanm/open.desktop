@@ -1,4 +1,4 @@
-ANDROID_DIR := packages/apps/mobile/android
+ANDROID_DIR := packages/apps/native/mobile/android
 
 .PHONY: all format lint test build verify assets icons
 

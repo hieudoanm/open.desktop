@@ -24,7 +24,7 @@ Requirements:
 Build and test:
 
 ```bash
-cd packages/apps/mobile/android
+cd packages/apps/native/mobile/android
 ./gradlew spotlessApply
 ./gradlew spotlessCheck
 ./gradlew :core:common:test

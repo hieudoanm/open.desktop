@@ -11,7 +11,7 @@ Brand asset pipeline for OpenDesktop. Small, strict rules — read before editin
 
 - `opendesktop-icon.svg`: 108×108 viewBox, black `#000` circle + white glyph. The glyph is the `PiDesktop` path from react-icons/pi at `translate(19.54 17.38) scale(0.26923)`.
 - Keep SVGs self-contained: no external refs, fonts, or raster embeds.
-- When the mark changes, mirror it into `packages/apps/mobile/android/app/src/main/res/drawable/ic_launcher.xml` (Android vector drawable port) — there is no automated sync yet.
+- When the mark changes, mirror it into `packages/apps/native/mobile/android/app/src/main/res/drawable/ic_launcher.xml` (Android vector drawable port) — there is no automated sync yet.
 
 ## Commands
 

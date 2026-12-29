@@ -6,10 +6,10 @@ The desktop environment itself — a free, open-source Android launcher with tas
 
 | Path | App | Status |
 | ---- | --- | ------ |
-| [`mobile/android`](mobile/android/) | Native Android launcher — the product itself | active |
+| [`native/mobile/android`](native/mobile/android/) | Native Android launcher — the product itself | active |
 
-Future platforms slot in as sibling directories — `apps/mobile/…`,
-`apps/desktop/<toolkit>/` — without touching shared logic.
+Future platforms slot in as sibling directories — `apps/native/desktop/…` —
+without touching shared logic.
 
 ## Conventions
 

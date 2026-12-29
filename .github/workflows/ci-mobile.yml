@@ -42,27 +42,27 @@ jobs:
         uses: gradle/actions/setup-gradle@v6.5.0
 
       - name: Make wrapper executable
-        run: chmod +x ./packages/apps/mobile/android/gradlew
+        run: chmod +x ./packages/apps/native/mobile/android/gradlew
 
       - name: Check Kotlin formatting
         run: ./gradlew --no-daemon spotlessCheck
-        working-directory: packages/apps/mobile/android
+        working-directory: packages/apps/native/mobile/android
 
       - name: Run unit tests
         run: ./gradlew --no-daemon test
-        working-directory: packages/apps/mobile/android
+        working-directory: packages/apps/native/mobile/android
 
       - name: Run Android lint
         run: ./gradlew --no-daemon :app:lintDebug
-        working-directory: packages/apps/mobile/android
+        working-directory: packages/apps/native/mobile/android
 
       - name: Build debug APK
         run: ./gradlew --no-daemon :app:assembleDebug
-        working-directory: packages/apps/mobile/android
+        working-directory: packages/apps/native/mobile/android
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v7.0.2
         with:
           name: opendesktop-debug-apk
-          path: packages/apps/mobile/android/app/build/outputs/apk/debug/*.apk
+          path: packages/apps/native/mobile/android/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error

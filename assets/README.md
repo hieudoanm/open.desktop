@@ -33,7 +33,7 @@ Rules:
   (`translate(19.54 17.38) scale(0.26923)`); the circle stays `#000`.
 - Any new glyph must come with its license file under `branding/licenses/`.
 - The Android launcher icon
-  (`packages/apps/mobile/android/app/src/main/res/drawable/ic_launcher.xml`)
+  (`packages/apps/native/mobile/android/app/src/main/res/drawable/ic_launcher.xml`)
   is a vector port of this SVG — keep it in sync when the mark changes.
 
 ## Regenerating

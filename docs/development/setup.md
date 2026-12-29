@@ -17,7 +17,7 @@ make lint                        # Kotlin formatting checks and Android static a
 make test                        # all local unit tests
 make build                       # build debug APK
 make verify                      # lint, test and build
-cd packages/apps/mobile/android
+cd packages/apps/native/mobile/android
 ./gradlew :core:common:test      # fast pure-JVM tests
 make assets                      # regenerate branding PNG assets
 ./scripts/install.sh             # build and install on a connected Android device

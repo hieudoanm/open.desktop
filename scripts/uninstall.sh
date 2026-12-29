@@ -46,9 +46,9 @@ find_adb() {
     if [[ -n "${ANDROID_SDK_ROOT:-}" ]]; then
         candidates+=("$ANDROID_SDK_ROOT/platform-tools/adb")
     fi
-    if [[ -f "$ROOT_DIR/packages/apps/mobile/android/local.properties" ]]; then
+    if [[ -f "$ROOT_DIR/packages/apps/native/mobile/android/local.properties" ]]; then
         local sdk_dir
-        sdk_dir="$(sed -n 's/^sdk\.dir=//p' "$ROOT_DIR/packages/apps/mobile/android/local.properties" | tail -n 1)"
+        sdk_dir="$(sed -n 's/^sdk\.dir=//p' "$ROOT_DIR/packages/apps/native/mobile/android/local.properties" | tail -n 1)"
         sdk_dir="${sdk_dir/#\~/$HOME}"
         candidates+=("$sdk_dir/platform-tools/adb")
     fi

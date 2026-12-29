@@ -1,4 +1,4 @@
-# packages/apps/mobile — OpenDesktop Android app
+# packages/apps/native/mobile — OpenDesktop Android app
 
 OpenDesktop: a free, open-source desktop environment for Android (external
 monitor + keyboard/mouse), installed as a HOME launcher — no root required.
@@ -18,7 +18,7 @@ Pure Kotlin + Jetpack Compose; the only mobile package in this repo.
 
 ## Commands
 
-Run from `packages/apps/mobile/android` (or repo root `make` targets):
+Run from `packages/apps/native/mobile/android` (or repo root `make` targets):
 
 ```bash
 ./gradlew :app:assembleDebug        # debug APK
