@@ -6,7 +6,6 @@ The goal is a Samsung DeX / Motorola Smart Connect–class experience, built on 
 
 > **Status:** early development — application-level foundations across Phases 1–4 exist, with system integration and production release still incomplete. See `docs/roadmap.md` and `docs/development/` for exact status.
 
-
 ## Screenshots
 
 | Home | Downloads |
@@ -40,36 +39,6 @@ OpenDesktop is a real application-level desktop shell, not a replacement for And
 - Storage access is intentionally scoped to user-granted locations.
 
 See `docs/research/system-integration-gap-analysis.md`, `docs/architecture/compatibility-matrix.md` and `docs/user/permissions.md` for details.
-
-## Architecture
-
-| Layer | Module | Purpose |
-| --- | --- | --- |
-| OpenDesktop Shell | `:app` | Android application — desktop UI, sessions, file manager, launcher |
-| OpenDesktop Core | `:core:common` | Pure Kotlin/JVM domain logic — models, grid math, search, shortcuts, workspaces |
-| OpenDesktop System | *(future)* | Optional deeper AOSP integration — only where the app sandbox cannot reach |
-
-The shell (`:app`) is a standard Android app using Jetpack Compose and Material 3. It registers as a `HOME` activity so it can replace the launcher, and works without root.
-
-## Project structure
-
-```
-app/                  # Android application (org.open.desktop)
-  src/main/           # Manifest, Compose UI, resources
-core/common/          # Pure Kotlin/JVM module (org.open.desktop.core)
-  src/main/kotlin/    # Domain models + logic (no Android dependencies)
-  src/test/kotlin/    # JUnit4 unit tests
-docs/development/     # Phase specs — read before implementing
-  master-development.md
-  phase-0.md … phase-6.md
-docs/architecture/      # Architecture, technology and compatibility
-docs/research/          # Platform and competitive research
-docs/design/            # Design principles and interface specification
-docs/testing/           # Testing strategy
-docs/user/              # Installation, external display and troubleshooting
-assets/branding/        # Brand icon source and generated PNG assets
-gradle/libs.versions.toml  # Version catalog — all dependency versions live here
-```
 
 ## Requirements
 
@@ -110,19 +79,6 @@ make assets
 # Build, install and launch
 ./scripts/install.sh --launch
 ```
-
-## Conventions
-
-- **Kotlin only**, `org.open.desktop.*` package namespace (`org.open.desktop` for the app, `org.open.desktop.core` for shared logic).
-- **`:core:common` must stay Android-free** — plain Kotlin/JVM so it unit-tests without an emulator. Android APIs belong in `:app`.
-- **All dependency versions live in `gradle/libs.versions.toml`** — never hardcode versions in module `build.gradle.kts` files.
-- Kotlin style is enforced with Spotless + ktlint; run `./gradlew spotlessApply` from `packages/apps/native/mobile/android` before committing and verify with `./gradlew spotlessCheck`.
-- Compose UI uses Material 3 + the version catalog BOM; keep UI state in the app layer, domain rules in `core:common`.
-- No root, no privileged APIs in the base app — anything requiring them is documented per `docs/development/master-development.md`.
-
-## Development workflow
-
-Work follows the phase specs in `docs/development/` — read `master-development.md` first, then the relevant `phase-N.md`. Each phase is implemented sequentially; do not skip milestones or silently combine them.
 
 ## License
 
