@@ -28,18 +28,15 @@ jobs:
         with:
           install: 'java'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v4.0.4
+      - name: Set up Android SDK via ovm
+        uses: hieudoanm/open.version.manager@master
         with:
-          packages: platform-tools
+          install: 'android-sdk'
 
       - name: Install Android platform and build tools
         run: |
           yes | sdkmanager --licenses >/dev/null || true
-          sdkmanager "platforms;android-37.0" "platforms;android-37.1" "build-tools;37.0.0"
-
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v6.5.0
+          sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0"
 
       - name: Make wrapper executable
         run: chmod +x ./packages/apps/native/mobile/android/gradlew
