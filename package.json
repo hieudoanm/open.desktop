@@ -1,5 +1,5 @@
 {
-  "name": "@opendesktop/workspace",
+  "name": "@open.desktop/workspace",
   "version": "0.0.1",
   "private": true,
   "description": "OpenDesktop monorepo",
